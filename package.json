@@ -1,0 +1,19 @@
+{
+  "name": "magical-learning-assistant",
+  "version": "1.0.0",
+  "description": "A magical learning assistant for Class 4-8 students to discover their interests",
+  "main": "backend/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["education", "learning", "chatbot", "react", "node", "magical"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
